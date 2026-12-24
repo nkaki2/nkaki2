@@ -12,3 +12,9 @@ These days I write about AI agents, meaning and symbols, and how ordinary people
 
 - [Free Learning Resources Index](https://github.com/nkaki2/free-learning-index) — Free and low-cost higher-education resources, curated for self-learners. / 独学者のための無料・低価格の高等教育リソース索引。
 - [health-personal](https://github.com/nkaki2/health-personal) — A personal health-data tool for individual use. / 個人利用の健康データツール。
+
+## Writing / 書いているもの
+
+- Zenn: https://zenn.dev/nkaki
+- DEV: https://dev.to/kaki
+- note: (https://note.com/kaki）
